@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <title>IMC</title>
+
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>Calcul IMC</h1>
+
+    <p class="subtitle">Entrez vos informations</p>
+
+    <input type="number" id="poids" placeholder="Poids (kg)" step="0.1">
+
+    <input type="number" id="taille" placeholder="Taille (m)" step="0.01">
+
+    <button onclick="calculerIMC()">
+        Calculer
+    </button>
+
+    <div id="resultat" class="resultat"></div>
+
+</div>
+
+<script src="cordova.js"></script>
+<script src="js/index.js"></script>
+
+</body>
+</html>
